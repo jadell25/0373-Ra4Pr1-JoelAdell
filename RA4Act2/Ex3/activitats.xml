@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE activitats SYSTEM "activitats.dtd">
+<activitats>
+  <activitat codi="ACT001" tipus="esportiva">
+    <nom>Bàsquet</nom>
+    <monitor>Joan Puig</monitor>
+    <horari>Dimarts i dijous de 16:00 a 18:00</horari>
+    <participant>Anna Martí</participant>
+    <participant>Pere Soler</participant>
+    <participant>Laura Vila</participant>
+    <lloc>interior</lloc>
+  </activitat>
+  <activitat codi="ACT002" tipus="artistica">
+    <nom>Pintura</nom>
+    <monitor>Marta Ferrer</monitor>
+    <participant>Carles Roca</participant>
+    <participant>Júlia Mas</participant>
+    <lloc>interior</lloc>
+  </activitat>
+</activitats>

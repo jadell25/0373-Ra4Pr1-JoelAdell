@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<botiga
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:noNamespaceSchemaLocation="botiga.xsd">
+
+  <producte id="P001" estat="nou">
+    <nom>Portàtil Lenovo IdeaPad 3</nom>
+    <preu>649.99</preu>
+    <stock>15</stock>
+    <categoria>informatica</categoria>
+    <marca>Lenovo</marca>
+    <etiqueta>portàtil</etiqueta>
+    <etiqueta>windows</etiqueta>
+    <etiqueta>ofimàtica</etiqueta>
+  </producte>
+
+  <producte id="P002" estat="oferta">
+    <nom>Harry Potter i la Pedra Filosofal</nom>
+    <preu>8.95</preu>
+    <stock>42</stock>
+    <categoria>llibres</categoria>
+    <etiqueta>fantasia</etiqueta>
+    <etiqueta>juvenil</etiqueta>
+  </producte>
+
+</botiga>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persona dni="12345678A"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:noNamespaceSchemaLocation="persona.xsd">
+  <nom>Carles Vidal</nom>
+  <edat>32</edat>
+  <ciutat>Tortosa</ciutat>
+  <aficio>ciclisme</aficio>
+  <aficio>fotografia</aficio>
+  <aficio>cuina</aficio>
+  <nivell>mitja</nivell>
+</persona>
